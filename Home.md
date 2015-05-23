@@ -43,7 +43,7 @@ Flash API functions:
 
 Used to save a score of certain highscoreID of the player on the server. You can have many different highscoreID values, each one will represent a certain historic stat you want to track for the players (like Number of Kills or Fastest Time to achieve something). You can then talk to jimmydorry to get your own [Highscore Leaderboard](http://getdotastats.com/#d2mods__mod_highscores) on the site.
 
-```
+```as3
 statsHighscore.SaveHighScore(modID, highscoreID, highscoreValue);
 ```
 
@@ -51,7 +51,7 @@ statsHighscore.SaveHighScore(modID, highscoreID, highscoreValue);
 
 Get the Highscore of the player, using the SteamID acquired before. You will want to handle the case where there is no highscore.
 
-```
+```as3
 statsHighscore.GetPersonalLeaderboard(modID, callback);
 
 public function callback(jsonInfo:Object) {
@@ -75,7 +75,7 @@ public function callback(jsonInfo:Object) {
 
 Gets an array of the top 20 scores, with { userName, steamID, highscoreValue, date }
 
-```
+```as3
 statsHighscore.GetTopLeaderboard(modID, callback);
 
 public function callback(jsonInfo:Object) {
